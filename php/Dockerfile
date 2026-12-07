@@ -11,7 +11,7 @@ ARG OS=trixie
 ARG UID=1000
 ARG GID=1000
 
-FROM mlocati/php-extension-installer:2.13.2 AS ext-installer
+FROM mlocati/php-extension-installer:2.13.4 AS ext-installer
 FROM composer:2 AS composer
 
 FROM php:${PHP_VERSION}-${VARIANT}-${OS} AS base
